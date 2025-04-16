@@ -1,1 +1,2 @@
-Привет от даврамбека
+Информатика 
+https://dawrambek.github.io/info2025/
